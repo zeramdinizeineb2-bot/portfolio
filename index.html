@@ -1,55 +1,49 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="fr" class="dark">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="ZEINEB Zeramdini — Computer science student."
-    />
-    <meta name="theme-color" content="#101114" />
-    <title>ZEINEB Zeramdini |Computer science student</title>
-    <link rel="icon" href="images/avatar.jpeg" />
-    <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Zeineb Zeramdini, étudiante en informatique.">
+    <title>Portfolio | Zeineb Zeramdini</title>
+    <link rel="icon" href="images/avatar.jpg">
+    <link rel="stylesheet" href="css/style.css">
   </head>
   <body class="background">
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Retour en haut" title="Retour en haut">↑</button>
     <nav class="navbar">
-      <a class="brand" href="#home">ZZ<span>.</span></a
-      ><button
-        class="menu-toggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        ☰
-      </button>
-            <a class="brand" href="#home">Zeyneb Zeramdini<span>.</span></a>
-
+      <a class="brand" href="#home">Zeyneb Zeramdini<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <div class="nav-links">
-        <a href="#home">Home</a><a href="#about">About</a
-        ><a href="#education">Education</a><a href="#skills">Technologies</a
-        ><a href="#training">Training and courses</a
-        ><a href="#projects">Projects</a><a href="#contact">Contact</a
-        ><button
-          id="theme-toggle"
-          class="theme-toggle"
-          aria-label="Toggle theme"
-        >
-          ☀
-        </button>
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#training">Training and courses</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
       </div>
     </nav>
     <header id="home" class="hero section">
       <div class="hero-content">
         <p class="eyebrow">Computer science student · TUNISIA</p>
-        <h1>Hey, I'm<br /><span>Zeineb</span></h1>
+        <h1>Hey, I'm<br><span>Zeineb</span></h1>
         <p class="hero-copy">
-          Computer science student
-          <strong>responsive applications</strong> — transforming designs into
-          high-performance products.
+          I am a computer science student who enjoys building creative and
+          user-friendly digital experiences.
         </p>
+        <p class="hero-copy">
+          I am looking for an internship where I can apply my skills, learn from
+          a team, and contribute to real-world projects.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#contact">Contact Me</a>
+          <a class="button" href="#projects">View my projects</a>
+        </div>
       </div>
       <div class="hero-art">
-        <img src="images/avatar.jpg" alt="Abstract technology background" />
+        <img src="images/avatar.jpg" alt="Portrait of Zeineb Zeramdini">
       </div>
       <a class="scroll-hint" href="#about">SCROLL TO EXPLORE ↓</a>
     </header>
@@ -57,32 +51,16 @@
       <section id="about" class="section">
         <div class="section-grid">
           <div class="portrait-wrap">
-            <img
-              class="portrait"
-              src="images/IMG.jpg"
-              alt="Portrait of ZEINEB Zeramdini"
-            />
+            <img class="portrait" src="images/IMG.jpg" alt="Portrait of Zeineb Zeramdini">
           </div>
           <div>
             <p class="eyebrow">A LITTLE ABOUT ME</p>
             <h2>About me<span>.</span></h2>
-            <p>
-              I am an aspiring Web Developer and Computer Science student at the
-              Higher Institute of Computer Science of Mahdia. I am passionate
-              about building creative digital solutions and developing
-              user-friendly web applications. With a background in Python, C,
-              algorithms, and database management, I have developed strong
-              problem-solving skills and a good understanding of programming
-              fundamentals. I am eager to explore new technologies, take on
-              challenges, and continuously grow my expertise in web development.
-              <a
-                class="button"
-                href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/"
-                target="_blank"
-                rel="noopener"
-                >LinkedIn ↗</a
-              >
-            </p>
+            <p>I am a computer science student at the Higher Institute of Computer Science of Mahdia.</p>
+            <p>I enjoy developing creative digital solutions and user-friendly web applications.</p>
+            <p>My studies have helped me build problem-solving skills and a strong foundation in programming.</p>
+            <p>I am eager to learn new technologies and am currently looking for an internship where I can contribute and grow.</p>
+            <a class="button" href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
         </div>
       </section>
@@ -91,214 +69,114 @@
         <h2>Education<span>.</span></h2>
         <div class="timeline">
           <article class="education-card">
-            <div class="card-top">
-              <span class="date">2026 — 2029</span><span>Mahdia, Tunisia</span>
-            </div>
+            <div class="card-top"><span class="date">2026 — 2029</span><span>Mahdia, Tunisia</span></div>
             <h3>Bachelor in Computer Science</h3>
             <p>Higher Institute of Computer Science of Mahdia</p>
           </article>
-        </div>
-        <div class="timeline">
           <article class="education-card">
-            <div class="card-top">
-              <span class="date">2020 — 2024</span
-              ><span>Monastir, Tunisia</span>
-            </div>
+            <div class="card-top"><span class="date">2020 — 2024</span><span>Monastir, Tunisia</span></div>
             <h3>Baccalaureate in Experimental Sciences</h3>
             <p>Sayada Secondary School</p>
           </article>
         </div>
       </section>
-      <section id="skills" class="section">
+      <section id="technologies" class="section">
         <p class="eyebrow">MY TOOLKIT</p>
         <h2>Technologies<span>.</span></h2>
-        <p class="section-intro">
-          Tools and technologies I use to build modern web applications.
-        </p>
+        <p class="section-intro">Tools and technologies I use to build modern web applications.</p>
         <div class="skill-list">
-          <span>JavaScript</span><span>HTML5</span><span>CSS3</span
-          ><span>SQL</span><span>Linux</span><span>Python</span>
-          <span>Java</span>
+          <span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>SQL</span><span>Linux</span><span>Python</span><span>Java</span>
         </div>
+        <h2>Transferable skills<span>.</span></h2>
+        <div class="tags"><span>Teamwork</span><span>Communication</span><span>Creativity</span><span>Organization</span></div>
+        <h2>Languages<span>.</span></h2>
+        <div class="language"><p><strong>Arabic</strong> - Native</p><div class="bar"><div class="progress arabic"></div></div></div>
+        <div class="language"><p><strong>French</strong> - Intermediate</p><div class="bar"><div class="progress french"></div></div></div>
+        <div class="language"><p><strong>English</strong> - Intermediate</p><div class="bar"><div class="progress english"></div></div></div>
+        <div class="language"><p><strong>Spanish</strong> - Beginner</p><div class="bar"><div class="progress spanish"></div></div></div>
+        <h2>Interests<span>.</span></h2>
+        <div class="tags"><span>UI Design</span><span>Photography</span><span>Languages</span><span>Technology</span></div>
       </section>
-
       <section id="training" class="section">
         <p class="eyebrow">MY LEARNING JOURNEY</p>
-        <h2>Training & Courses<span>.</span></h2>
-
+        <h2>Training &amp; Courses<span>.</span></h2>
         <div class="timeline">
           <article class="experience-card">
-            <div class="card-top">
-              <span class="date">Programming Training</span>
-              <span>IEEE</span>
-            </div>
-
+            <div class="card-top"><span class="date">Programming Training</span><span>IEEE</span></div>
             <h3>C Programming</h3>
-
-            <p>
-              Completed a training program focused on learning the fundamental
-              concepts of the C programming language.
-            </p>
-
-            <div class="tags">
-              <span>C</span>
-              <span>Programming Fundamentals</span>
-              <span>Algorithms</span>
-            </div>
+            <p>Completed a training program focused on learning the fundamental concepts of the C programming language.</p>
+            <div class="tags"><span>C</span><span>Programming Fundamentals</span><span>Algorithms</span></div>
           </article>
-
           <article class="experience-card">
-            <div class="card-top">
-              <span class="date">Technical Training</span>
-              <span>Cisco Networking Academy</span>
-            </div>
-
+            <div class="card-top"><span class="date">Technical Training</span><span>Cisco Networking Academy</span></div>
             <h3>Linux Fundamentals</h3>
-
-            <p>
-              Learned the fundamentals of the Linux operating system and
-              practiced using the command line to manage files, processes, and
-              permissions.
-            </p>
-
-            <div class="tags">
-              <span>Linux</span>
-              <span>Command Line</span>
-              <span>Operating Systems</span>
-            </div>
+            <p>Learned the fundamentals of Linux and practiced using the command line to manage files, processes, and permissions.</p>
+            <div class="tags"><span>Linux</span><span>Command Line</span><span>Operating Systems</span></div>
           </article>
-
           <article class="experience-card">
-            <div class="card-top">
-              <span class="date">Language Training</span>
-              <span>Elite School Monastir</span>
-            </div>
-
+            <div class="card-top"><span class="date">Language Training</span><span>Elite School Monastir</span></div>
             <h3>Spanish Language</h3>
-
-            <p>
-              Completed beginner-level intensive Spanish courses, developing
-              basic knowledge of grammar, vocabulary, and conjugation.
-            </p>
-
-            <div class="tags">
-              <span>Spanish</span>
-              <span>Grammar</span>
-              <span>Vocabulary</span>
-            </div>
+            <p>Completed beginner-level intensive Spanish courses, developing basic knowledge of grammar and vocabulary.</p>
+            <div class="tags"><span>Spanish</span><span>Grammar</span><span>Vocabulary</span></div>
           </article>
         </div>
       </section>
-
-      <section id="#projects" class="section">
+      <section id="projects" class="section">
+        <p class="eyebrow">MY WORK</p>
         <h2>Projects<span>.</span></h2>
-        <p class="section-intro">
-          A selection of projects showcasing my experience and continuous
-          development as a computer science student.
-        </p>
+        <p class="section-intro">A selection of personal and academic projects.</p>
         <div class="project-grid">
           <article class="project-card">
-            <img
-              src="images/personality_quiz_app.png"
-              alt="Personality Quiz App preview"
-            />
-            <div class="project-body">
-              <span class="project-status">RECENT</span>
-              <h3>Personality Quiz App</h3>
-              <p>
-                An interactive personality quiz web app that guides users
-                through questions and displays instant results.
-              </p>
-              <div class="tags">
-                <span>Next.js</span><span>TypeScript</span><span>NestJS</span
-                ><span>Prisma</span><span>PostgreSQL</span>
-              </div>
-            </div>
+            <img src="images/personality_quiz_app.png" alt="Personality Quiz App preview">
+            <div class="project-body"><span class="project-status">2026 · WEB</span><h3>Personality Quiz App</h3><p><strong>Context:</strong> interactive personal project.<br><strong>Goal:</strong> guide users through questions and show a result.<br><strong>My role:</strong> interface design and implementation.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span></div></div>
           </article>
-          
           <article class="project-card">
-            <img
-              src="images/healthcare_dashboard.png"
-              alt="Healthcare Dashboard preview"
-            />
-            <div class="project-body">
-              <span class="project-status">RECENT</span>
-              <h3>Healthcare Dashboard</h3>
-              <p>
-                A dashboard focused on presenting key data and insights for
-                monitoring and decision-making.
-              </p>
-              <div class="tags">
-                <span>Next.js</span><span>TypeScript</span><span>React</span
-                ><span>Tailwind CSS</span>
-              </div>
-            </div>
+            <img src="images/healthcare_dashboard.png" alt="Healthcare Dashboard preview">
+            <div class="project-body"><span class="project-status">2026 · DASHBOARD</span><h3>Healthcare Dashboard</h3><p><strong>Context:</strong> healthcare data dashboard.<br><strong>Goal:</strong> present key data clearly.<br><strong>My role:</strong> interface design and development.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>React</span></div></div>
           </article>
-        
+          <article class="project-card">
+            <img src="images/chatbot.png" alt="Chatbot interface preview">
+            <div class="project-body"><span class="project-status">2025 · PERSONAL</span><h3>Chatbot Interface</h3><p><strong>Context:</strong> human-computer interaction.<br><strong>Goal:</strong> organize a simple conversation.<br><strong>My role:</strong> front-end implementation.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+          <article class="project-card">
+            <img src="images/IMG.jpg" alt="Personal portfolio preview">
+            <div class="project-body"><span class="project-status">2026 · PORTFOLIO</span><h3>Personal Portfolio</h3><p><strong>Context:</strong> academic portfolio project.<br><strong>Goal:</strong> present my profile and work.<br><strong>My role:</strong> design and implementation.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div>
+          </article>
         </div>
       </section>
-      <!-- LANGUAGES SECTION -->
-<section id="languages" class="section">
-    <h2>LANGUAGES</h2>
-
-    <div class="language">
-        <p><strong>Arabic</strong> - Native</p>
-        <div class="bar">
-            <div class="progress arabic"></div>
+      <section id="contact" class="section">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact<span>.</span></h2>
+        <div class="contact-layout">
+          <aside class="contact-details">
+            <h2>Contact details<span>.</span></h2>
+            <p><strong>Email</strong><br><a href="mailto:zeramdinizeineb2@gmail.com">zeramdinizeineb2@gmail.com</a></p>
+            <p><strong>City</strong><br>Sayada, Tunisia</p>
+            <p><strong>Social</strong><br><a href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/zeramdinizeineb2-bot" target="_blank" rel="noopener">GitHub</a></p>
+          </aside>
+          <form id="contact-form" novalidate>
+            <h2>Send a message</h2>
+            <div class="form-grid">
+              <div class="field"><label for="nom">Last name *</label><input id="nom" name="nom" type="text" autocomplete="family-name"><span class="error" id="nom-error"></span></div>
+              <div class="field"><label for="prenom">First name *</label><input id="prenom" name="prenom" type="text" autocomplete="given-name"><span class="error" id="prenom-error"></span></div>
+              <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><span class="error" id="email-error"></span></div>
+              <div class="field"><label for="objet">Subject *</label><select id="objet" name="objet"><option value="">Select a subject</option><option>Internship opportunity</option><option>Collaboration</option><option>Information request</option><option>Other</option></select><span class="error" id="objet-error"></span></div>
+              <div class="field full"><label for="message">Message *</label><textarea id="message" name="message" rows="6" placeholder="Your message (at least 20 characters)"></textarea><span class="error" id="message-error"></span></div>
+            </div>
+            <button class="button primary" type="submit">Send</button>
+            <p class="form-success" id="form-success" role="status"></p>
+          </form>
         </div>
-    </div>
-
-    <div class="language">
-        <p><strong>French</strong> - Intermediate</p>
-        <div class="bar">
-            <div class="progress french"></div>
-        </div>
-    </div>
-
-    <div class="language">
-        <p><strong>English</strong> - Intermediate</p>
-        <div class="bar">
-            <div class="progress english"></div>
-        </div>
-    </div>
-
-    <div class="language">
-        <p><strong>Spanish</strong> - Beginner</p>
-        <div class="bar">
-            <div class="progress spanish"></div>
-        </div>
-    </div>
-</section>
-      <section id="contact" class="section contact">
-        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-        <h2>Get in touch<span>.</span></h2>
-        <p>
-          I am currently seeking a summer internship opportunity where I can apply my academic knowledge, strengthen my technical skills, gain practical experience, and contribute to real-world projects in the field of computer science.
-        </p>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:zeramdinizeineb2@gmail.com"
-            >Email me ↗</a
-          ><a
-            class="button"
-            href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/"
-            target="_blank"
-            rel="noopener"
-            >LinkedIn ↗</a
-          ><a
-            class="button"
-            href="https://github.com/zeramdinizeineb2-bot"
-            target="_blank"
-            rel="noopener"
-            >GitHub ↗</a
-          >
-        </div>
-        <p class="email">zeramdinizeineb2@gmail.com</p>
       </section>
     </main>
     <footer>
-      <span>© <span id="year"></span> ZEINEB Zeramdini</span
-      ><a href="#home">Back to top ↑</a>
+      <span>© <span id="year"></span> ZEINEB Zeramdini</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/zeramdinizeineb2-bot" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>

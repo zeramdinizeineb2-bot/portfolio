@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Zeineb Zeramdini</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Retour en haut" title="Retour en haut">↑</button>
+    <nav class="navbar">
+      <a class="brand" href="index.html">Zeyneb Zeramdini<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a href="technologies.html">Technologies</a><a href="training.html">Training and courses</a><a href="projects.html">Projects</a><a class="active" href="contact.html" aria-current="page">Contact</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
+      </div>
+    </nav>
+    <main>
+      <section class="section">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1 class="page-title">Contact<span>.</span></h1>
+        <div class="contact-layout">
+          <aside class="contact-details">
+            <h2>Contact details<span>.</span></h2>
+            <p><strong>Email</strong><br><a href="mailto:zeramdinizeineb2@gmail.com">zeramdinizeineb2@gmail.com</a></p>
+            <p><strong>City</strong><br>Sayada, Tunisia</p>
+            <p><strong>Social</strong><br><a href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/zeramdinizeineb2-bot" target="_blank" rel="noopener">GitHub</a></p>
+          </aside>
+          <form id="contact-form" novalidate>
+            <h2>Send a message</h2>
+            <div class="form-grid">
+              <div class="field"><label for="nom">Last name *</label><input id="nom" name="nom" type="text" autocomplete="family-name"><span class="error" id="nom-error"></span></div>
+              <div class="field"><label for="prenom">First name *</label><input id="prenom" name="prenom" type="text" autocomplete="given-name"><span class="error" id="prenom-error"></span></div>
+              <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><span class="error" id="email-error"></span></div>
+              <div class="field"><label for="objet">Subject *</label><select id="objet" name="objet"><option value="">Select a subject</option><option>Internship opportunity</option><option>Collaboration</option><option>Information request</option><option>Other</option></select><span class="error" id="objet-error"></span></div>
+              <div class="field full"><label for="message">Message *</label><textarea id="message" name="message" rows="6" placeholder="Your message (at least 20 characters)"></textarea><span class="error" id="message-error"></span></div>
+            </div>
+            <button class="button primary" type="submit">Send</button>
+            <p class="form-success" id="form-success" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> ZEINEB Zeramdini</span><div class="footer-links"><a href="https://www.linkedin.com/in/zeineb-zeramdini-049244383/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/zeramdinizeineb2-bot" target="_blank" rel="noopener">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
